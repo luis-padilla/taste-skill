@@ -2,13 +2,12 @@
   "name": "taste-skill",
   "displayName": "taste-skill",
   "version": "2.5.1",
-  "description": "tasteskill 2.5.1: professional company websites at the figma.com and x.ai level, checked in a real browser."
+  "description": "tasteskill 2.5.1: professional company websites at the figma.com and x.ai level, checked in a real browser.",
   "author": {
     "name": "Test"
   },
   "repository": "https://github.com/luis-padilla/taste-skill",
   "license": "MIT",
-  "keywords": ["ai-slop", "design-rules", "copy-rules", "agent-skills", "ui", "accessibility"],
-  "skills": ["./skills/"],
-  }
+  "keywords": ["frontend", "design", "ui", "websites", "agent-skills"],
+  "skills": ["./skills/"]
 }
